@@ -226,13 +226,3 @@ div.notices.info p {
   border-top: 30px solid #fd9827;
   background: #fff2db;
 }
-
-.profile-photo {
-  max-height: 70vh;
-  overflow: auto;
-}
-
-#body .profile-photo img {
-  max-width: none;
-  margin: 0;
-}

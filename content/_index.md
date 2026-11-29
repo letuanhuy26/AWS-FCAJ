@@ -17,9 +17,7 @@ chapter: false
 | Role | FCJ Cloud Intern |
 | Placement dates | September 21 – December 14, 2026 |
 
-<div class="profile-photo" role="region" aria-label="Profile photo at original size" tabindex="0">
-  <img src="/images/avatar.jpeg" alt="Portrait of Le Tuan Huy">
-</div>
+<img src="/images/avatar.jpeg" alt="Portrait of Le Tuan Huy" width="300">
 
 ## In this report
 

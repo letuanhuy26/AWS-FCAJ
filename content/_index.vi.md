@@ -17,9 +17,7 @@ chapter: false
 | Vai trò | FCJ Cloud Intern |
 | Kỳ thực tập | 21/09/2026 – 14/12/2026 |
 
-<div class="profile-photo" role="region" aria-label="Ảnh đại diện ở kích thước gốc" tabindex="0">
-  <img src="/images/avatar.jpeg" alt="Ảnh chân dung Le Tuan Huy">
-</div>
+<img src="/images/avatar.jpeg" alt="Ảnh chân dung Le Tuan Huy" width="300">
 
 ## Các phần của báo cáo
 
