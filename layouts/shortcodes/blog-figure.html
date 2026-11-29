@@ -1,0 +1,6 @@
+<figure class="blog-figure">
+  <a href="{{ .Get "src" | relURL }}" target="_blank" rel="noopener" aria-label="{{ .Get "alt" }}">
+    <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" width="1600" height="720" loading="lazy" decoding="async">
+  </a>
+  <figcaption>{{ .Get "caption" }}</figcaption>
+</figure>

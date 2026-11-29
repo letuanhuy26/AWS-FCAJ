@@ -1,0 +1,52 @@
+baseURL = "https://letuanhuy26.github.io/AWS-FCAJ/"
+relativeURLs = false
+canonifyURLs = true
+# The archived AGREEME proposal is unrelated to the LabelVoice report.
+ignoreFiles = ['[/\\]2-Proposal[/\\]Proposal\.pdf$']
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
+
+theme = "hugo-theme-learn"
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+
+[params]
+  themeVariant = "workshop"
+  editURL = ""
+  description = ""
+  author = "Le Tuan Huy"
+  showVisitedLinks = true
+  disableBreadcrumb = false
+  disableNextPrev = false
+
+
+[languages]
+[languages.en]
+title = "Internship Report"
+weight = 1
+languageName = "English"
+
+[[languages.en.menu.shortcuts]]
+name = "<i class='fab fa-facebook'></i> AWS Study Group"
+identifier = "AWS Study Group FB"
+url = "https://www.facebook.com/groups/awsfcajfcj/"
+weight = 20
+
+[languages.vi]
+title = "Báo cáo thực tập"
+weight = 2
+languageName = "Tiếng Việt"
+
+[[languages.vi.menu.shortcuts]]
+name = "<i class='fab fa-facebook'></i> AWS Study Group"
+identifier = "AWS Study Group FB"
+url = "https://www.facebook.com/groups/awsfcajfcj/"
+weight = 20
+
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

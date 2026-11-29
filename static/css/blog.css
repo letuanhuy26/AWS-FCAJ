@@ -1,0 +1,66 @@
+#body-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  line-height: 1.75;
+}
+
+#body-inner h1,
+#body-inner h2,
+#body-inner h3 {
+  color: #283e5b !important;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+#body-inner h1 {
+  margin: 1.5rem 0 1rem;
+  font-size: clamp(1.65rem, 2.6vw, 2.35rem);
+}
+
+#body-inner h2 {
+  margin: 2.25rem 0 0.75rem;
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+}
+
+#body-inner h3 {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+#body-inner code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#body-inner .anchor {
+  position: static;
+  display: inline-block;
+  margin-left: 0.4rem;
+}
+
+.blog-figure {
+  margin: 1.75rem 0;
+}
+
+.blog-figure > a {
+  display: block;
+}
+
+#body .blog-figure img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid #dbe3ec;
+  border-radius: 8px;
+}
+
+.blog-figure figcaption {
+  margin-top: 0.65rem;
+  color: #52657c;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
