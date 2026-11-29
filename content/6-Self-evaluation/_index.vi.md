@@ -1,5 +1,5 @@
 ---
-title: "Tự đánh giá kỳ thực tập"
+title: "Tự đánh giá"
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
@@ -22,7 +22,7 @@ Lộ trình FCJ Cloud Intern tại AWS Vietnam đi từ cách tổ chức tài n
 | 11 | **Đóng góp cho dự án** | Hoàn thành phần việc và đưa ra ý kiến có ích cho nhóm | ☑ | ☐ | ☐ |
 | 12 | **Nhìn lại cả kỳ** | Tổng hợp tiến độ, chất lượng công việc và sự tiến bộ | ☑ | ☐ | ☐ |
 
-### Hướng rèn luyện tiếp theo
+### Cần cải thiện
 
 - Củng cố nền tảng kỹ thuật bằng cách tự dựng lại một số bài lab và giải thích lý do chọn từng dịch vụ.
 - Luyện cách khoanh vùng lỗi bằng giả thuyết, log và phép thử có thể lặp lại.

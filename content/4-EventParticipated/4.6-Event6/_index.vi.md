@@ -1,10 +1,12 @@
 ---
-title: "Xây dựng Agentic AI — Tối ưu ngữ cảnh với Amazon Bedrock"
+title: "Event 6"
 draft: true
 weight: 1
 chapter: false
 pre: " <b> 4.6. </b> "
 ---
+
+# BUILDING AGENTIC AI - Context Optimization with Amazon Bedrock
 
 **Dự kiến 05/12/2026, từ 09:00**  
 Tầng 26, tòa nhà Bitexco Financial Tower, TP. Hồ Chí Minh

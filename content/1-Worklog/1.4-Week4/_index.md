@@ -1,15 +1,15 @@
 ---
-title: "Week 4 — Monitoring and a WordPress deployment"
+title: "Week 4 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-## Focus
+## Week 4 Objectives:
 
 Practice CloudWatch, Route 53 Resolver and the AWS CLI, then document a multi-service application deployment. Continue the proposal, workshop and technical translations.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 12/10/2026 – 13/10/2026
 
@@ -37,6 +37,6 @@ Outline the workshop guide. Use Lab 11 to operate services and troubleshoot from
 
 Follow AI-Driven Development Life Cycle: Reimagining Software Engineering and share progress at the weekly meeting.
 
-## Weekly outcomes
+## Week 4 Achievements:
 
 The week put metrics, logs, alarms and hybrid DNS into practice. The WordPress lab combined EC2, RDS, load balancing, Auto Scaling and CloudFront. The first two blog translations were completed.

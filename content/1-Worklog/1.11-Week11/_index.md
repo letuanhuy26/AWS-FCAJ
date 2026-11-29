@@ -1,15 +1,15 @@
 ---
-title: "Week 11 — Planned RAG integration and SageMaker practice"
+title: "Week 11 Worklog"
 weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-## Focus
+## OBJECTIVES IN WEEK 11
 
 Connect hybrid search to question answering, practice SAM deployment, prepare data and evaluate XGBoost on SageMaker, and explore coding assistants in VS Code.
 
-## Planned schedule
+## TASKS OF WEEK 11
 
 ### 30/11/2026
 
@@ -58,6 +58,6 @@ Review the test cases and distinguish retrieval quality, answer generation and S
 
 - [AWS RAG overview](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
 
-## Expected outcomes
+## LEARNING OUTCOMES IN WEEK 11
 
 Expected outputs include a RAG flow whose sources can be checked, a tested SAM stack and notes on XGBoost evaluation and VS Code tooling.

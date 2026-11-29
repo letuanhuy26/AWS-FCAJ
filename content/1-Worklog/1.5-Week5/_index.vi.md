@@ -1,15 +1,15 @@
 ---
-title: "Tuần 5 — Phác thảo kiến trúc, di chuyển VM và tối ưu EC2"
+title: "Worklog Tuần 5"
 weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-## Trọng tâm
+## Mục tiêu tuần 5:
 
 Chuyển ý tưởng dự án thành sơ đồ kiến trúc, thử đưa máy ảo từ môi trường nội bộ lên AWS và tìm cách tự động hóa quản lý EC2. Khởi động khóa AWS Cloud Practitioner Essentials.
 
-## Các đầu việc
+## Công việc đã thực hiện trong tuần:
 
 ### 19/10/2026
 
@@ -36,6 +36,6 @@ Gắn tag vào EC2 và dùng IAM role, Lambda cùng EventBridge để thực hà
 
 - <https://000022.awsfcaj.com/>
 
-## Kết quả trong tuần
+## Kết quả đạt được trong tuần 5:
 
 Bản đề xuất có kiến trúc và phân công rõ hơn. Lab 14 tạo AMI từ máy ảo nội bộ, Lab 22 thực hành điều khiển EC2 theo lịch. Sáu mô-đun đầu và bài dịch blog thứ ba được hoàn tất.

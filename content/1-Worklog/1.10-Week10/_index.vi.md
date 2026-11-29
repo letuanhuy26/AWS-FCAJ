@@ -1,15 +1,15 @@
 ---
-title: "Tuần 10 — Tìm kiếm lai, CI/CD và quan sát serverless"
+title: "Worklog Tuần 10"
 weight: 2
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-## Trọng tâm
+## MỤC TIÊU TUẦN 10
 
 Thiết kế truy xuất kết hợp, kết nối frontend với các dịch vụ AWS và thực hành theo dõi một bản triển khai tự động.
 
-## Các đầu việc
+## CÔNG VIỆC TUẦN 10
 
 ### 23/11/2026 – 24/11/2026
 
@@ -68,6 +68,6 @@ Xem lại lượt chạy pipeline và xác định log cùng trace cần dùng �
 - [Lab 24](https://000084.awsfcaj.com/en/2-build-sam-pipeline/)
 - [Lab 25](https://000085.awsfcaj.com/en/1-preparation/)
 
-## Kết quả trong tuần
+## KẾT QUẢ CẦN ĐẠT TRONG TUẦN 10
 
 Bài thực hành nối S3, Lambda, DynamoDB và API Gateway với CORS. Việc theo dõi một commit qua CodePipeline, CloudWatch và X-Ray bổ sung quy trình chẩn đoán. Nhóm cũng hoàn tất workshop.

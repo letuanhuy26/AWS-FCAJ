@@ -1,15 +1,15 @@
 ---
-title: "Week 12 — Planned RAG migration and operational validation"
+title: "Week 12 Worklog"
 weight: 2
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-## Focus
+## OBJECTIVES IN WEEK 12
 
 Plan the RAG setup with RDS for PostgreSQL, pgvector and Bedrock. Define infrastructure in Terraform and prepare governance and monitoring controls.
 
-## Planned schedule
+## TASKS OF WEEK 12
 
 ### 07/12/2026
 
@@ -63,6 +63,6 @@ Review Terraform changes, sample RAG answers and monitoring signals before decid
 - [Terraform AWS provider](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
 - [Lab 33](https://000036.awsfcaj.com/vi/1-introduce/)
 
-## Expected outcomes
+## LEARNING OUTCOMES IN WEEK 12
 
 The planned milestones validate retrieval and model calls, clarify provisioning permissions, and identify when to consult Flow Logs, Grafana and CloudWatch.

@@ -1,15 +1,15 @@
 ---
-title: "Week 2 — Hybrid DNS, EC2 operations and S3 hosting"
+title: "Week 2 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-## Focus
+## Week 2 Objectives:
 
 Connect DNS across AWS and an on-premises network, practice IAM-based EC2 administration, and use Cloud9 and the AWS CLI while deploying a static site.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 28/09/2026 – 29/09/2026
 
@@ -49,6 +49,6 @@ Create an S3 bucket and study access-key authentication before attaching an IAM 
 - <https://000049.awsfcaj.com/>
 - <https://000057.awsfcaj.com/>
 
-## Weekly outcomes
+## Week 2 Achievements:
 
 The labs covered hybrid DNS, VPC connectivity, EC2 recovery and static hosting. Vietnam Cloud Day added examples from the builder community.

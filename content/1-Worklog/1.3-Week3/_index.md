@@ -1,15 +1,15 @@
 ---
-title: "Week 3 — RDS, automatic scaling and proposal discovery"
+title: "Week 3 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-## Focus
+## Week 3 Objectives:
 
 Practice database connectivity and recovery, observe scaling under varying load, and define the project problem with the team.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 05/10/2026 – 06/10/2026
 
@@ -43,6 +43,6 @@ Bring learning updates and project ideas to the weekly meeting and agree how to 
 
 Agree on the first set of proposal requirements and split the initial work.
 
-## Weekly outcomes
+## Week 3 Achievements:
 
 Labs 05 and 06 provided exercises in data operations and application scaling. The team sketched a proposal, assessed feasibility and began assigning work.

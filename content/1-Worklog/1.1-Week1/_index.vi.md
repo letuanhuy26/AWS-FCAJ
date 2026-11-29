@@ -1,15 +1,15 @@
 ---
-title: "Tuần 1 — Nền tảng AWS và thực hành VPC"
+title: "Worklog Tuần 1"
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-## Trọng tâm
+## Mục tiêu tuần 1:
 
 Thống nhất cách theo dõi tiến độ với nhóm, sau đó dùng AWS Management Console để nối kiến thức cloud cơ bản với bài thực hành mạng.
 
-## Các đầu việc
+## Công việc đã thực hiện trong tuần:
 
 ### 21/09/2026
 
@@ -62,6 +62,6 @@ Theo dõi buổi khởi động Buildrathon của CMC Global.
 
 - [Ghi chép sự kiện]({{< relref "/4-EventParticipated/4.2-Event2" >}})
 
-## Kết quả trong tuần
+## Kết quả đạt được trong tuần 1:
 
 Lab 01 và Lab 03 giúp làm quen với Console, triển khai các thành phần VPC và kiểm tra kết nối bằng Flow Logs, CloudWatch và Session Manager.

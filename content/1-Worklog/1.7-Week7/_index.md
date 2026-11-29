@@ -1,15 +1,15 @@
 ---
-title: "Week 7 — Kubernetes on EKS and the delivery pipeline"
+title: "Week 7 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-## Focus
+## Week 7 Objectives:
 
 Study how Kubernetes organizes containers and practice delivering a GitHub change to EKS through CI/CD.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 02/11/2026 – 03/11/2026
 
@@ -35,6 +35,6 @@ Create the EKS cluster in Lab 62, then use GitHub, CodePipeline and CodeBuild to
 
 Report the status of current work at the weekly meeting.
 
-## Weekly outcomes
+## Week 7 Achievements:
 
 Lab 126 clarified Kubernetes structure. Lab 62 connected image build, publication and deployment. The project team agreed on data and user flows, addressed defects and began midterm preparation.

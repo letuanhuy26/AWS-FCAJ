@@ -1,10 +1,12 @@
 ---
-title: "Workshop DevOps trên AWS"
+title: "Event 4"
 draft: true
 weight: 1
 chapter: false
 pre: " <b> 4.4. </b> "
 ---
+
+# Workshop DevOps trên AWS
 
 **17/11/2026, 08:30–17:00**  
 Tầng 26, tòa nhà Bitexco Financial Tower, TP. Hồ Chí Minh

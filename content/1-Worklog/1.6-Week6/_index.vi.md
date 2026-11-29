@@ -1,15 +1,15 @@
 ---
-title: "Tuần 6 — Quản lý tài nguyên và trực quan hóa số liệu"
+title: "Worklog Tuần 6"
 weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-## Trọng tâm
+## Mục tiêu tuần 6:
 
 Hoàn thành các mô-đun còn lại của khóa Cloud Practitioner Essentials, đồng thời thực hành cách nhóm tài nguyên và theo dõi hệ thống.
 
-## Các đầu việc
+## Công việc đã thực hiện trong tuần:
 
 ### 26/10/2026 – 28/10/2026
 
@@ -41,6 +41,6 @@ Hoàn tất mô-đun 12–13 và chia sẻ phần đã thực hiện trong buổ
 
 So sánh các phương án kiến trúc để thống nhất hướng đi của dự án.
 
-## Kết quả trong tuần
+## Kết quả đạt được trong tuần 6:
 
 Khóa Cloud Practitioner Essentials được hoàn tất. Hai bài lab minh họa cách tìm tài nguyên theo tag và đọc số liệu AWS trên Grafana. Nhóm cũng thống nhất hướng thiết kế.

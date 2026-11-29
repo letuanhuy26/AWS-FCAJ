@@ -1,15 +1,15 @@
 ---
-title: "Tuần 9 — Chuẩn bị dữ liệu, giao diện và chi phí kiến trúc"
+title: "Worklog Tuần 9"
 weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-## Trọng tâm
+## Mục tiêu tuần 9:
 
 Hoàn thiện yêu cầu frontend, thống nhất bộ nhận diện và rà soát chi phí thiết kế trong khi tiếp tục chuẩn bị dữ liệu.
 
-## Các đầu việc
+## Công việc đã thực hiện trong tuần:
 
 ### 16/11/2026 – 18/11/2026
 
@@ -27,6 +27,6 @@ Thử lại công cụ xử lý dữ liệu cùng nhóm, chốt bộ nhận di�
 
 Tiếp tục thu thập dữ liệu và chỉnh sơ đồ dựa trên các phương án giảm chi phí đã khảo sát.
 
-## Kết quả trong tuần
+## Kết quả đạt được trong tuần 9:
 
 Bản đề xuất và yêu cầu frontend được cập nhật theo kiến trúc mới. Nhóm thống nhất bộ nhận diện, tiếp tục chuẩn bị dữ liệu và xem xét tài nguyên có thể lược bớt.

@@ -1,15 +1,15 @@
 ---
-title: "Tuần 2 — DNS lai, quản lý EC2 và website trên S3"
+title: "Worklog Tuần 2"
 weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-## Trọng tâm
+## Mục tiêu tuần 2:
 
 Kết nối phân giải tên giữa AWS và mạng nội bộ, thực hành quản lý EC2 bằng IAM, rồi dùng Cloud9 và AWS CLI trong bài triển khai web tĩnh.
 
-## Các đầu việc
+## Công việc đã thực hiện trong tuần:
 
 ### 28/09/2026 – 29/09/2026
 
@@ -49,6 +49,6 @@ Tạo bucket và xem cách ứng dụng xác thực bằng access key trước k
 - <https://000049.awsfcaj.com/>
 - <https://000057.awsfcaj.com/>
 
-## Kết quả trong tuần
+## Kết quả đạt được trong tuần 2:
 
 Các bài thực hành bao quát DNS lai, kết nối giữa VPC, khôi phục EC2 và lưu trữ tĩnh. Vietnam Cloud Day bổ sung ví dụ từ cộng đồng.

@@ -1,15 +1,15 @@
 ---
-title: "Tuần 3 — RDS, tự động mở rộng và ý tưởng đề xuất"
+title: "Worklog Tuần 3"
 weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-## Trọng tâm
+## Mục tiêu tuần 3:
 
 Thực hành kết nối và khôi phục cơ sở dữ liệu, quan sát Auto Scaling khi tải thay đổi và làm rõ bài toán dự án cùng nhóm.
 
-## Các đầu việc
+## Công việc đã thực hiện trong tuần:
 
 ### 05/10/2026 – 06/10/2026
 
@@ -43,6 +43,6 @@ Chia sẻ nội dung đã học và các hướng dự án, rồi thống nhất
 
 Thống nhất nhóm yêu cầu ban đầu của bản đề xuất và chia các đầu việc để bắt đầu triển khai.
 
-## Kết quả trong tuần
+## Kết quả đạt được trong tuần 3:
 
 Lab 05 và Lab 06 cung cấp hai bài kiểm chứng về quản trị dữ liệu và mở rộng ứng dụng. Nhóm phác thảo đề xuất, đánh giá khả thi và bắt đầu phân công.

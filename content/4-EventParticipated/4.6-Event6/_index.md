@@ -1,10 +1,12 @@
 ---
-title: "Building Agentic AI — Context Optimization with Amazon Bedrock"
+title: "Event 6"
 draft: true
 weight: 1
 chapter: false
 pre: " <b> 4.6. </b> "
 ---
+
+# BUILDING AGENTIC AI - Context Optimization with Amazon Bedrock
 
 **Scheduled for December 5, 2026, from 09:00**  
 26th floor of Bitexco Financial Tower, Ho Chi Minh City

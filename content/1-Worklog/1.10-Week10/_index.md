@@ -1,15 +1,15 @@
 ---
-title: "Week 10 — Hybrid search, CI/CD and serverless observability"
+title: "Week 10 Worklog"
 weight: 2
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-## Focus
+## OBJECTIVES IN WEEK 10
 
 Design combined retrieval, connect the frontend to AWS services, and learn to observe an automated deployment.
 
-## Activity log
+## TASKS OF WEEK 10
 
 ### 23/11/2026 – 24/11/2026
 
@@ -68,6 +68,6 @@ Review the pipeline execution and identify the logs and trace needed to follow a
 - [Lab 24](https://000084.awsfcaj.com/en/2-build-sam-pipeline/)
 - [Lab 25](https://000085.awsfcaj.com/en/1-preparation/)
 
-## Weekly outcomes
+## LEARNING OUTCOMES IN WEEK 10
 
 The labs connected S3, Lambda, DynamoDB and API Gateway with CORS. Following a commit through CodePipeline, CloudWatch and X-Ray provided a troubleshooting workflow. The team also completed the workshop.

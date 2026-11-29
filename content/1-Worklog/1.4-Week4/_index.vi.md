@@ -1,15 +1,15 @@
 ---
-title: "Tuần 4 — Giám sát hệ thống và triển khai WordPress"
+title: "Worklog Tuần 4"
 weight: 1
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-## Trọng tâm
+## Mục tiêu tuần 4:
 
 Thử CloudWatch, Route 53 Resolver và AWS CLI, sau đó ghi lại cách triển khai một ứng dụng nhiều thành phần. Tiếp tục đề xuất, workshop và các bài dịch kỹ thuật.
 
-## Các đầu việc
+## Công việc đã thực hiện trong tuần:
 
 ### 12/10/2026 – 13/10/2026
 
@@ -37,6 +37,6 @@ Lập dàn ý tài liệu workshop. Dùng Lab 11 để thao tác và chẩn đo�
 
 Theo dõi phiên AI-Driven Development Life Cycle: Reimagining Software Engineering và cập nhật tiến độ trong buổi họp tuần.
 
-## Kết quả trong tuần
+## Kết quả đạt được trong tuần 4:
 
 Tuần này đưa chỉ số, log, cảnh báo và DNS lai vào thực hành. Bài WordPress kết hợp EC2, RDS, cân bằng tải, Auto Scaling và CloudFront. Hai bài blog đầu tiên được dịch.

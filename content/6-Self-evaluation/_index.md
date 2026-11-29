@@ -1,5 +1,5 @@
 ---
-title: "Internship self-review"
+title: "Self-Assessment"
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
@@ -22,7 +22,7 @@ The FCJ Cloud Intern program at AWS Vietnam began with resource organization, pe
 | 11 | **Project contribution** | Deliver assigned work and offer ideas that help the team | ☑ | ☐ | ☐ |
 | 12 | **Placement as a whole** | Review progress, quality of work and development across the program | ☑ | ☐ | ☐ |
 
-### Skills to develop next
+### Needs Improvement
 
 - Rebuild selected labs and explain why each AWS service belongs in the design.
 - Use a hypothesis, logs and a repeatable test to narrow down technical problems.

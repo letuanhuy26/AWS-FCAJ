@@ -1,15 +1,15 @@
 ---
-title: "Week 1 — AWS fundamentals and a first VPC"
+title: "Week 1 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-## Focus
+## Week 1 Objectives:
 
 Agree how the team will track progress, then use the AWS Management Console to connect cloud fundamentals with networking practice.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 21/09/2026
 
@@ -62,6 +62,6 @@ Follow the CMC Global Buildrathon kickoff.
 
 - [Event notes]({{< relref "/4-EventParticipated/4.2-Event2" >}})
 
-## Weekly outcomes
+## Week 1 Achievements:
 
 Labs 01 and 03 provided practice navigating the console, deploying VPC components and checking connectivity with Flow Logs, CloudWatch and Session Manager.

@@ -1,15 +1,15 @@
 ---
-title: "Week 5 — Architecture planning, VM import and EC2 cost controls"
+title: "Week 5 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-## Focus
+## Week 5 Objectives:
 
 Turn the project idea into an architecture sketch, practice importing an on-premises VM, and explore automating EC2 management. Begin AWS Cloud Practitioner Essentials.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 19/10/2026
 
@@ -36,6 +36,6 @@ Tag EC2 instances and combine an IAM role, Lambda and EventBridge for cost autom
 
 - <https://000022.awsfcaj.com/>
 
-## Weekly outcomes
+## Week 5 Achievements:
 
 The proposal gained a clearer architecture and division of work. Lab 14 turned an on-premises VM into an AMI, and Lab 22 covered scheduled EC2 operations. The first six course modules and the third blog translation were completed.

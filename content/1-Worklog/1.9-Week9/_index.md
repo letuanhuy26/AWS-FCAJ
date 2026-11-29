@@ -1,15 +1,15 @@
 ---
-title: "Week 9 — Data preparation, frontend scope and architecture costs"
+title: "Week 9 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-## Focus
+## Week 9 Objectives:
 
 Settle frontend requirements and the visual identity, then review architecture costs while preparing project data.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 16/11/2026 – 18/11/2026
 
@@ -27,6 +27,6 @@ Recheck the data tool with the project team, settle the visual identity and work
 
 Continue collecting data and revise the diagram using the cost-saving options under review.
 
-## Weekly outcomes
+## Week 9 Achievements:
 
 The proposal and frontend requirements were updated to reflect the design. The team chose a visual identity, continued preparing data and reviewed which resources could be removed.

@@ -1,15 +1,15 @@
 ---
-title: "Tuần 12 — Kế hoạch chuyển RAG lên AWS và kiểm tra vận hành"
+title: "Worklog Tuần 12"
 weight: 2
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-## Trọng tâm
+## MỤC TIÊU TUẦN 12
 
 Chuẩn bị phương án RDS for PostgreSQL, pgvector và Bedrock cho RAG. Mô tả hạ tầng bằng Terraform và chuẩn bị IAM cùng tín hiệu giám sát.
 
-## Lịch thực hiện dự kiến
+## CÔNG VIỆC TUẦN 12
 
 ### 07/12/2026
 
@@ -63,6 +63,6 @@ Rà các quyền IAM cần áp dụng để giới hạn việc tạo tài nguy�
 - [Terraform AWS Provider](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
 - [Lab 33](https://000036.awsfcaj.com/vi/1-introduce/)
 
-## Đầu ra dự kiến
+## KẾT QUẢ CẦN ĐẠT TRONG TUẦN 12
 
 Các mốc dự kiến kiểm chứng luồng truy xuất và gọi mô hình, làm rõ quyền tạo tài nguyên, rồi xác định vai trò của Flow Logs, Grafana và CloudWatch khi chẩn đoán.

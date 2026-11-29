@@ -1,5 +1,5 @@
 ---
-title: "Tiến độ theo tuần"
+title: "Nhật ký công việc"
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -7,15 +7,15 @@ pre: " <b> 1. </b> "
 
 Nhật ký theo dõi các bài lab AWS, tiến độ của dự án và phần chuẩn bị workshop qua 12 tuần. Hai tuần cuối ghi các đầu việc dự kiến.
 
-1. [Nền tảng AWS và thực hành VPC](1.1-week1/)
-2. [DNS lai, quản lý EC2 và website trên S3](1.2-week2/)
-3. [RDS, tự động mở rộng và ý tưởng đề xuất](1.3-week3/)
-4. [Giám sát hệ thống và triển khai WordPress](1.4-week4/)
-5. [Phác thảo kiến trúc, di chuyển VM và tối ưu EC2](1.5-week5/)
-6. [Quản lý tài nguyên và trực quan hóa số liệu](1.6-week6/)
-7. [Kubernetes trên EKS và luồng CI/CD](1.7-week7/)
-8. [Quyền theo tag, CloudFormation và kiểm thử workshop](1.8-week8/)
-9. [Chuẩn bị dữ liệu, giao diện và chi phí kiến trúc](1.9-week9/)
-10. [Tìm kiếm lai, CI/CD và quan sát serverless](1.10-week10/)
-11. [Lịch dự kiến tích hợp RAG và thực hành SageMaker](1.11-week11/)
-12. [Kế hoạch chuyển RAG lên AWS và kiểm tra vận hành](1.12-week12/)
+1. [Làm quen với AWS và các dịch vụ cốt lõi của AWS](1.1-week1/)
+2. [Học về IAM, S3 và triển khai một website tĩnh](1.2-week2/)
+3. [Làm việc với RDS, EC2 Auto Scaling, ý tưởng đề xuất](1.3-week3/)
+4. [Làm quen với các công cụ giám sát và phân tích](1.4-week4/)
+5. [Thiết kế kiến trúc đầu tiên, học về tối ưu chi phí](1.5-week5/)
+6. [Học cách sử dụng các công cụ quản lý tài nguyên và trực quan hóa](1.6-week6/)
+7. [Học cách triển khai và quản lý ứng dụng trên Amazon EKS](1.7-week7/)
+8. [Tự động hóa hạ tầng bằng AWS CloudFormation, thi giữa kỳ](1.8-week8/)
+9. [Xử lý và chuẩn bị dữ liệu, yêu cầu front-end cho dự án](1.9-week9/)
+10. [Công cụ Hybrid Search và CI/CD cho ứng dụng serverless](1.10-week10/)
+11. [Tích hợp hệ thống RAG, SageMaker và công cụ lập trình AI](1.11-week11/)
+12. [Di chuyển RAG lên AWS, Terraform và giám sát nâng cao](1.12-week12/)

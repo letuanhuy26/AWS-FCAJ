@@ -1,15 +1,15 @@
 ---
-title: "Week 6 — Resource organization and metrics dashboards"
+title: "Week 6 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-## Focus
+## Week 6 Objectives:
 
 Finish the remaining Cloud Practitioner Essentials modules while practicing resource grouping and system monitoring.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 26/10/2026 – 28/10/2026
 
@@ -41,6 +41,6 @@ Finish modules 12–13 and summarize progress at the regular team meeting.
 
 Compare architecture options and agree how the project should proceed.
 
-## Weekly outcomes
+## Week 6 Achievements:
 
 The Cloud Practitioner Essentials course was completed. Two labs showed how to find tagged resources and read AWS metrics in Grafana. The project team also agreed on an architectural direction.

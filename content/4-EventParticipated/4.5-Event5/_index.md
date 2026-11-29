@@ -1,10 +1,12 @@
 ---
-title: "AWS Cloud Mastery Series #3 — Security Pillar"
+title: "Event 5"
 draft: true
 weight: 1
 chapter: false
 pre: " <b> 4.5. </b> "
 ---
+
+# AWS Cloud Mastery Series #3: Theo AWS Well-Architected Security Pillar
 
 **November 29, 2026, 08:30–12:00**  
 26th floor of Bitexco Financial Tower, Ho Chi Minh City

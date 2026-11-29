@@ -1,15 +1,15 @@
 ---
-title: "Week 8 — Tag-based access, CloudFormation and workshop testing"
+title: "Week 8 Worklog"
 weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-## Focus
+## Week 8 Objectives:
 
 Apply least-privilege IAM, provision infrastructure from a template and test the workshop flow. Prepare for the midterm and address project blockers.
 
-## Activity log
+## Tasks accomplished this week:
 
 ### 09/11/2026 – 10/11/2026
 
@@ -36,6 +36,6 @@ Follow the Cloud Mastery sessions.
 
 - [Event notes]({{< relref "/4-EventParticipated/4.3-Event3" >}})
 
-## Weekly outcomes
+## Week 8 Achievements:
 
 The labs clarified tag conditions and repeatable stack creation. The workshop was tested end to end, configuration issues were recorded and the midterm was completed.
