@@ -15,7 +15,10 @@ Apply least-privilege IAM, provision infrastructure from a template and test the
 
 Use tag conditions in an IAM policy to narrow EC2 actions in Lab 28. In Lab 37, prepare a CloudFormation IAM user or role and provision a stack from a template. Continue organizing revision material.
 
-**References** · <https://000028.awsfcaj.com> · <https://000037.awsfcaj.com>
+**References**
+
+- <https://000028.awsfcaj.com>
+- <https://000037.awsfcaj.com>
 
 ### 11/11/2026 – 12/11/2026
 
@@ -29,7 +32,9 @@ Run the workshop from start to finish against the written guide. Fix settings, s
 
 Follow the Cloud Mastery sessions.
 
-**References** · [Event notes]({{< relref "/4-EventParticipated/4.3-Event3" >}})
+**References**
+
+- [Event notes]({{< relref "/4-EventParticipated/4.3-Event3" >}})
 
 ## Weekly outcomes
 

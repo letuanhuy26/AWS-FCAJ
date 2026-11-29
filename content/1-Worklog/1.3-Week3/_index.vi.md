@@ -15,7 +15,9 @@ Thực hành kết nối và khôi phục cơ sở dữ liệu, quan sát Auto S
 
 Dựng RDS trong Lab 05, thử kết nối từ EC2 và dùng snapshot để sao lưu hoặc phục hồi. Tìm hiểu thêm cách quản lý bản sao dữ liệu.
 
-**Tài liệu tham khảo** · <https://000005.awsfcaj.com/>
+**Tài liệu tham khảo**
+
+- <https://000005.awsfcaj.com/>
 
 ### 06/10/2026
 
@@ -25,7 +27,9 @@ Trong buổi báo cáo tiến độ, nhóm xác định người dùng hướng 
 
 Dùng Launch Template để giữ cấu hình EC2 đồng nhất. Nối Auto Scaling Group với Application Load Balancer trong Lab 06 và quan sát số instance thay đổi khi tăng hoặc giảm tải.
 
-**Tài liệu tham khảo** · <https://000006.awsfcaj.com/>
+**Tài liệu tham khảo**
+
+- <https://000006.awsfcaj.com/>
 
 ### 08/10/2026 – 09/10/2026
 

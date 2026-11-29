@@ -23,13 +23,18 @@ Define the application problem with the team, draft the proposal and trace the m
 
 Work through modules 1–6 and define the planned features. In Lab 14, export a VM, transfer the image to S3 and import it as an AMI.
 
-**References** · <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7> · <https://000014.awsfcaj.com/>
+**References**
+
+- <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7>
+- <https://000014.awsfcaj.com/>
 
 ### 23/10/2026
 
 Tag EC2 instances and combine an IAM role, Lambda and EventBridge for cost automation in Lab 22. Share the result at the weekly update.
 
-**References** · <https://000022.awsfcaj.com/>
+**References**
+
+- <https://000022.awsfcaj.com/>
 
 ## Weekly outcomes
 

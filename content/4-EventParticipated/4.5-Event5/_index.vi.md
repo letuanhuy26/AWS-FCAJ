@@ -13,15 +13,25 @@ Tầng 26, tòa nhà Bitexco Financial Tower, TP. Hồ Chí Minh
 
 Chương trình dùng trụ cột bảo mật của AWS Well-Architected để liên hệ mô hình chia sẻ trách nhiệm với quyền tối thiểu, Zero Trust và phòng thủ nhiều lớp. Nội dung đi qua năm nhóm quyết định triển khai, sau đó thảo luận tình huống thực tế và hỏi đáp.
 
-**Danh tính và truy cập.** Chọn IAM user, role và policy. Dùng IAM Identity Center cho đăng nhập một lần và permission set, bật MFA, luân chuyển thông tin xác thực khi cần và rà quyền bằng IAM Access Analyzer.
+**Danh tính và truy cập**
 
-**Phát hiện và theo dõi.** Xem hoạt động trong CloudTrail và tập trung kết quả từ GuardDuty, Security Hub. Lưu VPC Flow Logs, log load balancer và log truy cập S3. Quản lý quy tắc phát hiện dưới dạng có thể duyệt và lưu phiên bản.
+Chọn IAM user, role và policy. Dùng IAM Identity Center cho đăng nhập một lần và permission set, bật MFA, luân chuyển thông tin xác thực khi cần và rà quyền bằng IAM Access Analyzer.
 
-**Bảo vệ hạ tầng.** Chia vùng mạng theo workload, phân biệt security group với network ACL, rồi cân nhắc AWS WAF, Shield và Network Firewall ở lớp thích hợp.
+**Phát hiện và theo dõi**
 
-**Bảo vệ dữ liệu.** Mã hóa khi lưu và truyền, quản lý khóa qua AWS KMS, chọn Secrets Manager hoặc Systems Manager Parameter Store cho bí mật và cấu hình.
+Xem hoạt động trong CloudTrail và tập trung kết quả từ GuardDuty, Security Hub. Lưu VPC Flow Logs, log load balancer và log truy cập S3. Quản lý quy tắc phát hiện dưới dạng có thể duyệt và lưu phiên bản.
 
-**Ứng phó sự cố.** Soạn quy trình cho tình huống lộ thông tin xác thực IAM hoặc vô tình mở bucket S3 công khai. Xác định bước có thể tự động hóa bằng Lambda và Step Functions.
+**Bảo vệ hạ tầng**
+
+Chia vùng mạng theo workload, phân biệt security group với network ACL, rồi cân nhắc AWS WAF, Shield và Network Firewall ở lớp thích hợp.
+
+**Bảo vệ dữ liệu**
+
+Mã hóa khi lưu và truyền, quản lý khóa qua AWS KMS, chọn Secrets Manager hoặc Systems Manager Parameter Store cho bí mật và cấu hình.
+
+**Ứng phó sự cố**
+
+Soạn quy trình cho tình huống lộ thông tin xác thực IAM hoặc vô tình mở bucket S3 công khai. Xác định bước có thể tự động hóa bằng Lambda và Step Functions.
 
 ## Cách áp dụng vào công việc
 

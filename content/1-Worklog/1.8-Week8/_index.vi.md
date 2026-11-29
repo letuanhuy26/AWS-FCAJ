@@ -15,7 +15,10 @@ pre: " <b> 1.8. </b> "
 
 Dùng điều kiện tag trong IAM policy để chỉ cho phép các thao tác EC2 phù hợp ở Lab 28. Trong Lab 37, chuẩn bị IAM user hoặc role cho CloudFormation và tạo stack từ template. Tiếp tục hệ thống hóa tài liệu ôn tập.
 
-**Tài liệu tham khảo** · <https://000028.awsfcaj.com> · <https://000037.awsfcaj.com>
+**Tài liệu tham khảo**
+
+- <https://000028.awsfcaj.com>
+- <https://000037.awsfcaj.com>
 
 ### 11/11/2026 – 12/11/2026
 
@@ -29,7 +32,9 @@ Chạy workshop từ đầu đến cuối và đối chiếu thao tác với tà
 
 Theo dõi nội dung sự kiện Cloud Mastery.
 
-**Tài liệu tham khảo** · [Ghi chép sự kiện]({{< relref "/4-EventParticipated/4.3-Event3" >}})
+**Tài liệu tham khảo**
+
+- [Ghi chép sự kiện]({{< relref "/4-EventParticipated/4.3-Event3" >}})
 
 ## Kết quả trong tuần
 

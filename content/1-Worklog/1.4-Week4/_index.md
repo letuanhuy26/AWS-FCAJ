@@ -15,7 +15,10 @@ Practice CloudWatch, Route 53 Resolver and the AWS CLI, then document a multi-se
 
 Turn working notes into a structured log. In Lab 08, collect EC2 application metrics, create metric filters from logs, configure alarms and build a dashboard. In Lab 10, simulate on-premises DNS with AD, configure each Resolver endpoint and forwarding rule, and test resolution.
 
-**References** · <https://000008.awsfcaj.com/> · <https://000010.awsfcaj.com/>
+**References**
+
+- <https://000008.awsfcaj.com/>
+- <https://000010.awsfcaj.com/>
 
 ### 13/10/2026
 
@@ -25,7 +28,10 @@ Review risks and feature demand in the progress meeting, then restructure the pr
 
 Outline the workshop guide. Use Lab 11 to operate services and troubleshoot from the AWS CLI. Deploy WordPress on EC2 and RDS in Lab 21, adding load balancing, scaling and CloudFront delivery.
 
-**References** · <https://000011.awsfcaj.com/> · <https://000021.awsfcaj.com/>
+**References**
+
+- <https://000011.awsfcaj.com/>
+- <https://000021.awsfcaj.com/>
 
 ### 16/10/2026
 

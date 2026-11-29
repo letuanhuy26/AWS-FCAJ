@@ -15,7 +15,9 @@ Tìm hiểu cách Kubernetes tổ chức container và thực hành đưa bản 
 
 Cập nhật sơ đồ kiến trúc và đọc Lab 126 theo từng lớp: cluster, worker node, Pod, Deployment và DaemonSet. Xem trình tự triển khai microservice trên EKS.
 
-**Tài liệu tham khảo** · <https://000126.awsfcaj.com/>
+**Tài liệu tham khảo**
+
+- <https://000126.awsfcaj.com/>
 
 ### 04/11/2026
 
@@ -25,7 +27,9 @@ Chốt nguồn và định dạng dữ liệu, kiểm tra tính năng và sửa 
 
 Trong Lab 62, tạo cluster EKS và thiết lập pipeline GitHub, CodePipeline, CodeBuild để build, đẩy image và triển khai theo commit. Cấu hình RBAC cho các bước cần truy cập cluster.
 
-**Tài liệu tham khảo** · <https://000062.awsfcaj.com/>
+**Tài liệu tham khảo**
+
+- <https://000062.awsfcaj.com/>
 
 ### 06/11/2026
 

@@ -6,9 +6,14 @@ chapter: false
 
 ## Intern profile
 
-I’m **Le Tuan Huy** (student ID **SE203989**) from FPT University, Ho Chi Minh City. My **FCJ Cloud Intern** placement at Amazon Web Services Vietnam Co., Ltd. runs from September 21 to December 14, 2026.
-
-You can reach me at **0938341932** or **letuanhuy0903@gmail.com**.
+**Full name** · Le Tuan Huy\
+**Student ID** · SE203989\
+**University** · FPT University, Ho Chi Minh City\
+**Host organization** · Amazon Web Services Vietnam Co., Ltd.\
+**Role** · FCJ Cloud Intern\
+**Placement dates** · September 21 – December 14, 2026\
+**Phone** · 0938341932\
+**Email** · letuanhuy0903@gmail.com
 
 <img src="/images/avatar.jpeg" alt="Portrait of Le Tuan Huy" width="300">
 

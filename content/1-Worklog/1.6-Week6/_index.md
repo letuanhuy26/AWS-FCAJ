@@ -15,19 +15,27 @@ Finish the remaining Cloud Practitioner Essentials modules while practicing reso
 
 Study modules 7–9 and update the proposal. In Lab 29, install Grafana on EC2, connect AWS data sources and inspect live activity. In Lab 27, apply key-value tags, filter EC2 and S3 resources and create Resource Groups by tag or stack.
 
-**References** · <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7> · <https://000029.awsfcaj.com/> · <https://000027.awsfcaj.com/>
+**References**
+
+- <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7>
+- <https://000029.awsfcaj.com/>
+- <https://000027.awsfcaj.com/>
 
 ### 29/10/2026
 
 Continue the course with modules 10 and 11.
 
-**References** · <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7>
+**References**
+
+- <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7>
 
 ### 30/10/2026 – 31/10/2026
 
 Finish modules 12–13 and summarize progress at the regular team meeting.
 
-**References** · <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7>
+**References**
+
+- <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7>
 
 ### 31/10/2026
 

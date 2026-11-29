@@ -23,13 +23,18 @@ Cùng nhóm xác định vấn đề ứng dụng cần giải quyết, viết p
 
 Học mô-đun 1–6 và chốt danh sách chức năng dự kiến. Trong Lab 14, xuất máy ảo khỏi nền tảng nội bộ, tải tệp lên S3 và nhập lại dưới dạng AMI.
 
-**Tài liệu tham khảo** · <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7> · <https://000014.awsfcaj.com/>
+**Tài liệu tham khảo**
+
+- <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7>
+- <https://000014.awsfcaj.com/>
 
 ### 23/10/2026
 
 Gắn tag vào EC2 và dùng IAM role, Lambda cùng EventBridge để thực hành tự động hóa chi phí trong Lab 22. Mang kết quả vào buổi cập nhật nhóm.
 
-**Tài liệu tham khảo** · <https://000022.awsfcaj.com/>
+**Tài liệu tham khảo**
+
+- <https://000022.awsfcaj.com/>
 
 ## Kết quả trong tuần
 

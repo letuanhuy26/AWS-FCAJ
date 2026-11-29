@@ -13,15 +13,25 @@ pre: " <b> 4.5. </b> "
 
 The workshop uses the AWS Well-Architected Security Pillar to connect the shared responsibility model with least privilege, zero trust and defense in depth. The agenda groups implementation decisions into five areas and closes with scenario discussion and Q&A.
 
-**Identity and access.** Choose between IAM users, roles and policies. Use IAM Identity Center for single sign-on and permission sets, enforce MFA, rotate credentials where needed, and review access with IAM Access Analyzer.
+**Identity and access**
 
-**Detection and monitoring.** Review activity in CloudTrail, analyze findings in GuardDuty and Security Hub, and retain network, load balancer and S3 access logs. Keep detection rules in a reviewable, version-controlled form.
+Choose between IAM users, roles and policies. Use IAM Identity Center for single sign-on and permission sets, enforce MFA, rotate credentials where needed, and review access with IAM Access Analyzer.
 
-**Infrastructure protection.** Segment workloads, distinguish security groups from network ACLs, and evaluate AWS WAF, Shield and Network Firewall at the relevant layers.
+**Detection and monitoring**
 
-**Data protection.** Encrypt stored data and network traffic, manage keys through AWS KMS, and select Secrets Manager or Systems Manager Parameter Store for secrets and configuration.
+Review activity in CloudTrail, analyze findings in GuardDuty and Security Hub, and retain network, load balancer and S3 access logs. Keep detection rules in a reviewable, version-controlled form.
 
-**Incident response.** Prepare playbooks for exposed IAM credentials and accidentally public S3 buckets. Identify response steps to automate with Lambda and Step Functions.
+**Infrastructure protection**
+
+Segment workloads, distinguish security groups from network ACLs, and evaluate AWS WAF, Shield and Network Firewall at the relevant layers.
+
+**Data protection**
+
+Encrypt stored data and network traffic, manage keys through AWS KMS, and select Secrets Manager or Systems Manager Parameter Store for secrets and configuration.
+
+**Incident response**
+
+Prepare playbooks for exposed IAM credentials and accidentally public S3 buckets. Identify response steps to automate with Lambda and Step Functions.
 
 ## Applying the material
 

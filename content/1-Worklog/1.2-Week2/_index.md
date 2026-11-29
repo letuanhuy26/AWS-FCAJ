@@ -15,19 +15,25 @@ Connect DNS across AWS and an on-premises network, practice IAM-based EC2 admini
 
 Use Lab 10 to validate DNS in both directions. Configure inbound and outbound Route 53 Resolver endpoints and forwarding rules, then test queries across both environments.
 
-**References** · <https://000010.awsfcaj.com/>
+**References**
+
+- <https://000010.awsfcaj.com/>
 
 ### 29/09/2026
 
 Follow AWS CLOUD & AI DAY 2026 at the HCMC watch party.
 
-**References** · [Event notes]({{< relref "/4-EventParticipated/4.1-Event1" >}})
+**References**
+
+- [Event notes]({{< relref "/4-EventParticipated/4.1-Event1" >}})
 
 ### 30/09/2026 – 01/10/2026
 
 Practice resizing EC2, managing EBS snapshots, creating a custom AMI and restoring instance access in Lab 04. Set up AWS User Management and review IAM's role in cost management.
 
-**References** · <https://000004.awsfcaj.com/>
+**References**
+
+- <https://000004.awsfcaj.com/>
 
 ### 01/10/2026
 
@@ -37,7 +43,11 @@ Follow the practical builder sessions at the Vietnam Cloud Day 2026 HCM City Con
 
 Create an S3 bucket and study access-key authentication before attaching an IAM role to EC2 in Lab 48. Use the AWS CLI in Cloud9 in Lab 49. In Lab 57, publish the static site and work with public-access controls, CloudFront, versioning and Cross-Region Replication.
 
-**References** · <https://000048.awsfcaj.com/> · <https://000049.awsfcaj.com/> · <https://000057.awsfcaj.com/>
+**References**
+
+- <https://000048.awsfcaj.com/>
+- <https://000049.awsfcaj.com/>
+- <https://000057.awsfcaj.com/>
 
 ## Weekly outcomes
 

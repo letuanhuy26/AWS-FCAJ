@@ -15,41 +15,58 @@ Design combined retrieval, connect the frontend to AWS services, and learn to ob
 
 Describe what keyword and vector retrievers each return and how the backend combines their candidates.
 
-**References** · [Hybrid search paper](https://arxiv.org/pdf/2408.09236) · [OpenSearch hybrid search](https://aws.amazon.com/vi/blogs/big-data/hybrid-search-with-amazon-opensearch-service/)
+**References**
+
+- [Hybrid search paper](https://arxiv.org/pdf/2408.09236)
+- [OpenSearch hybrid search](https://aws.amazon.com/vi/blogs/big-data/hybrid-search-with-amazon-opensearch-service/)
 
 ### 24/11/2026
 
 In Lab 22, trigger a Lambda image resize with an S3 event. Write results to DynamoDB, review the execution role and clean up after testing.
 
-**References** · [Lab 22](https://000078.awsfcaj.com/en/1-introduce/)
+**References**
+
+- [Lab 22](https://000078.awsfcaj.com/en/1-introduce/)
 
 ### 25/11/2026
 
 In Lab 23, connect sample frontend operations to DynamoDB through API Gateway and Lambda. Configure CORS and verify reads, writes and deletes using Postman and the UI.
 
-**References** · [Lab 23](https://000079.awsfcaj.com/en/1-introduce/)
+**References**
+
+- [Lab 23](https://000079.awsfcaj.com/en/1-introduce/)
 
 ### 26/11/2026
 
 Agree on the workshop workflow, review the architecture and instructions, and use a demo to gather feedback and close remaining gaps.
 
-**References** · [Workshop guide]({{< relref "/5-Workshop" >}})
+**References**
+
+- [Workshop guide]({{< relref "/5-Workshop" >}})
 
 ### 27/11/2026
 
 In Labs 24–25, build source-driven delivery pipelines for the frontend and AWS SAM backend. Verify a deployment and use CloudWatch logs, metrics and alarms together with X-Ray traces to investigate failures.
 
-**References** · [Lab 24 — CodePipeline](https://000084.awsfcaj.com/en/2-build-sam-pipeline/) · [Lab 25 — CloudWatch and X-Ray](https://000085.awsfcaj.com/en/1-preparation/)
+**References**
+
+- [Lab 24 — CodePipeline](https://000084.awsfcaj.com/en/2-build-sam-pipeline/)
+- [Lab 25 — CloudWatch and X-Ray](https://000085.awsfcaj.com/en/1-preparation/)
 
 ### 28/11/2026
 
 Run an exact-term query and a reworded one, then note where each retrieval approach provides useful results.
 
-**References** · [OpenSearch hybrid search](https://aws.amazon.com/vi/blogs/big-data/hybrid-search-with-amazon-opensearch-service/)
+**References**
+
+- [OpenSearch hybrid search](https://aws.amazon.com/vi/blogs/big-data/hybrid-search-with-amazon-opensearch-service/)
 
 Review the pipeline execution and identify the logs and trace needed to follow a failing request.
 
-**References** · [Lab 24](https://000084.awsfcaj.com/en/2-build-sam-pipeline/) · [Lab 25](https://000085.awsfcaj.com/en/1-preparation/)
+**References**
+
+- [Lab 24](https://000084.awsfcaj.com/en/2-build-sam-pipeline/)
+- [Lab 25](https://000085.awsfcaj.com/en/1-preparation/)
 
 ## Weekly outcomes
 

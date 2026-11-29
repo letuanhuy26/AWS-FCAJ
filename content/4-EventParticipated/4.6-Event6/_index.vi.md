@@ -17,11 +17,17 @@ Theo đề cương, Nguyen Gia Hung mở đầu với các luồng agentic trên
 
 Phiên AWS mô tả quá trình từ giao diện chat đến agent biết dùng công cụ, rồi hệ thống nhiều vai trò phối hợp. Đề cương nêu CrewAI, Google ADK, LangGraph, LangChain, LlamaIndex, OpenAI Agents SDK và Strands Agents như các lựa chọn framework.
 
-**Bộ nhớ và công cụ.** Giữ ngữ cảnh qua nhiều lượt, lưu dữ liệu dài hạn và hỗ trợ lưu trữ tự quản lý. Gateway đưa API và Lambda đã phê duyệt vào bộ công cụ qua MCP và IAM. Trình duyệt và trình thông dịch hỗ trợ tác vụ web và phân tích trong phạm vi quyền.
+**Bộ nhớ và công cụ**
 
-**Runtime và danh tính.** Chạy agent trong các phiên tách biệt, kể cả tác vụ kéo dài. Gán danh tính, giới hạn API và công cụ được gọi, đồng thời duy trì khả năng kiểm toán.
+Giữ ngữ cảnh qua nhiều lượt, lưu dữ liệu dài hạn và hỗ trợ lưu trữ tự quản lý. Gateway đưa API và Lambda đã phê duyệt vào bộ công cụ qua MCP và IAM. Trình duyệt và trình thông dịch hỗ trợ tác vụ web và phân tích trong phạm vi quyền.
 
-**Giám sát.** Theo dõi quyết định và lượt gọi công cụ qua trace. Dùng log, số token và độ trễ để kiểm tra hành vi và chi phí.
+**Runtime và danh tính**
+
+Chạy agent trong các phiên tách biệt, kể cả tác vụ kéo dài. Gán danh tính, giới hạn API và công cụ được gọi, đồng thời duy trì khả năng kiểm toán.
+
+**Giám sát**
+
+Theo dõi quyết định và lượt gọi công cụ qua trace. Dùng log, số token và độ trễ để kiểm tra hành vi và chi phí.
 
 Các thành phần được quản lý hỗ trợ mở rộng và quản trị hạ tầng. Đề cương cũng giới thiệu giải pháp trên AWS Marketplace và bản demo kiểm chứng ý tưởng. [Demo AgentCore](http://agentcore.builderstudio.marketing.aws.dev)
 

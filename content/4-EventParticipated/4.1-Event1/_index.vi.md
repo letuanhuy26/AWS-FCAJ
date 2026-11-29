@@ -20,93 +20,177 @@ Bảng dưới đây diễn giải 42 mã phiên theo thứ tự chương trình
 
 ### Buổi sáng
 
-**KEY001** · Werner Vogels, Eric Yeo, Mai Le, Jens Lottner. Phiên khai mạc lý giải các lựa chọn kỹ thuật của AWS từ những ràng buộc thực tế. Ví dụ của Katalon và Techcombank cho thấy vai trò của agentic AI trong phát triển, hiện đại hóa và bảo mật.
+**KEY001** · Werner Vogels, Eric Yeo, Mai Le, Jens Lottner
 
-**DEV205** · VPBank. Backstage chuẩn hóa mã khởi tạo, Helm chart và pipeline. EKS, Crossplane và Terragrunt hỗ trợ cấp phát tài nguyên tự phục vụ qua nhiều tài khoản.
+Phiên khai mạc lý giải các lựa chọn kỹ thuật của AWS từ những ràng buộc thực tế. Ví dụ của Katalon và Techcombank cho thấy vai trò của agentic AI trong phát triển, hiện đại hóa và bảo mật.
 
-**DEV303** · Cloud Kinetics. Ba cách định tuyến bằng luật cố định, phân loại ngữ nghĩa và Bedrock Intelligent Prompt Routing được so sánh về chi phí, độ trễ và công sức vận hành.
+**DEV205** · VPBank
 
-**AIM201** · Katalon, AWS. AWS trình bày cách quản trị dữ liệu và nâng độ tin cậy khi triển khai Bedrock, AgentCore. Katalon giới thiệu True Platform để kiểm tra độc lập mã sinh ra và lưu bằng chứng.
+Backstage chuẩn hóa mã khởi tạo, Helm chart và pipeline. EKS, Crossplane và Terragrunt hỗ trợ cấp phát tài nguyên tự phục vụ qua nhiều tài khoản.
 
-**ANT202** · AWS. Pipeline, lưu trữ và quản trị tạo nền cho việc dùng chung dữ liệu giữa các ứng dụng AI và theo dõi chi phí vận hành.
+**DEV303** · Cloud Kinetics
 
-**DVT203** · AWS. Kiro dựa vào yêu cầu thành văn và các quyết định thiết kế để bám đúng phạm vi khi sửa mã, kiểm thử, cập nhật tài liệu và xử lý nợ kỹ thuật.
+Ba cách định tuyến bằng luật cố định, phân loại ngữ nghĩa và Bedrock Intelligent Prompt Routing được so sánh về chi phí, độ trễ và công sức vận hành.
 
-**DVT205** · AWS. Cách làm theo đặc tả tiếp nối nội dung của DVT203 và giữ mục tiêu phát triển nhất quán từ thiết kế đến kiểm thử và phát hành.
+**AIM201** · Katalon, AWS
 
-**AIM302** · AWS. AWS Transform hỗ trợ đánh giá hệ thống và chia đợt di chuyển. Kiro giúp lập phương án, còn AgentCore hỗ trợ điều phối khi chuyển đổi.
+AWS trình bày cách quản trị dữ liệu và nâng độ tin cậy khi triển khai Bedrock, AgentCore. Katalon giới thiệu True Platform để kiểm tra độc lập mã sinh ra và lưu bằng chứng.
 
-**AIM103** · AWS. Bài lab Amazon Quick đi từ tạo trợ lý đến nối nguồn tri thức, chỉnh chỉ dẫn, thêm kỹ năng và thực hiện tác vụ nghiên cứu.
+**ANT202** · AWS
 
-**DEV401** · Vingroup. Thông tin xác thực ngắn hạn qua IAM và STS giữ ngữ cảnh danh tính workload khi qua ranh giới tin cậy và giới hạn quyền được cấp.
+Pipeline, lưu trữ và quản trị tạo nền cho việc dùng chung dữ liệu giữa các ứng dụng AI và theo dõi chi phí vận hành.
 
-**PRT301-S** · eCloudvalley. Khởi đầu bằng quyền chỉ đọc, rồi kiểm tra độ mới, nguồn gốc, chất lượng và quyền truy cập dữ liệu trước khi giao tác vụ có hành động.
+**DVT203** · AWS
 
-**PRT201-S** · G-AsiaPacific Vietnam. Công cụ và quy trình chung giúp theo dõi mức dùng AI, ngân sách, bảo mật và chất lượng giữa các nhóm.
+Kiro dựa vào yêu cầu thành văn và các quyết định thiết kế để bám đúng phạm vi khi sửa mã, kiểm thử, cập nhật tài liệu và xử lý nợ kỹ thuật.
 
-**PRT205-S** · TechX Corporation. XoraDataOps chuẩn bị dữ liệu theo quy tắc quản trị. Xora Resolve ghép ngữ cảnh dịch vụ với tín hiệu sự cố để điều tra, duyệt khôi phục và kiểm tra lại.
+**DVT205** · AWS
+
+Cách làm theo đặc tả tiếp nối nội dung của DVT203 và giữ mục tiêu phát triển nhất quán từ thiết kế đến kiểm thử và phát hành.
+
+**AIM302** · AWS
+
+AWS Transform hỗ trợ đánh giá hệ thống và chia đợt di chuyển. Kiro giúp lập phương án, còn AgentCore hỗ trợ điều phối khi chuyển đổi.
+
+**AIM103** · AWS
+
+Bài lab Amazon Quick đi từ tạo trợ lý đến nối nguồn tri thức, chỉnh chỉ dẫn, thêm kỹ năng và thực hiện tác vụ nghiên cứu.
+
+**DEV401** · Vingroup
+
+Thông tin xác thực ngắn hạn qua IAM và STS giữ ngữ cảnh danh tính workload khi qua ranh giới tin cậy và giới hạn quyền được cấp.
+
+**PRT301-S** · eCloudvalley
+
+Khởi đầu bằng quyền chỉ đọc, rồi kiểm tra độ mới, nguồn gốc, chất lượng và quyền truy cập dữ liệu trước khi giao tác vụ có hành động.
+
+**PRT201-S** · G-AsiaPacific Vietnam
+
+Công cụ và quy trình chung giúp theo dõi mức dùng AI, ngân sách, bảo mật và chất lượng giữa các nhóm.
+
+**PRT205-S** · TechX Corporation
+
+XoraDataOps chuẩn bị dữ liệu theo quy tắc quản trị. Xora Resolve ghép ngữ cảnh dịch vụ với tín hiệu sự cố để điều tra, duyệt khôi phục và kiểm tra lại.
 
 ### Đầu giờ chiều
 
-**AIM303** · AWS. Phiên hiện đại hóa SQL Server và .NET tập trung vào chuyển schema, thủ tục lưu trữ và logic nhúng sang Aurora PostgreSQL.
+**AIM303** · AWS
 
-**ANT201** · AWS. Ví dụ bảo hiểm dùng Strands Agents và AgentCore để minh họa công cụ, trạng thái, truy xuất, cache và bảo mật.
+Phiên hiện đại hóa SQL Server và .NET tập trung vào chuyển schema, thủ tục lưu trữ và logic nhúng sang Aurora PostgreSQL.
 
-**DEV209** · G-AsiaPacific Vietnam. AI-DLC giúp nhóm tổ chức công việc và lần theo quyết định khi AI tham gia nhiều giai đoạn phát triển.
+**ANT201** · AWS
 
-**DVT209** · Techcom Securities (TCBS), AWS. TCBS báo cáo thời gian phát triển giảm 26% sau khi áp dụng Kiro và AI-DLC, đồng thời chia sẻ các bước từ thử nghiệm đến áp dụng toàn công ty.
+Ví dụ bảo hiểm dùng Strands Agents và AgentCore để minh họa công cụ, trạng thái, truy xuất, cache và bảo mật.
 
-**ANT211** · AWS. Lakehouse tham chiếu dựa trên S3 và Apache Iceberg, quản trị chung qua SageMaker và nối với Bedrock, AgentCore.
+**DEV209** · G-AsiaPacific Vietnam
 
-**DEV204** · FCAJ. Cách chọn S3 Standard, Intelligent-Tiering hay lớp lưu trữ dài hạn dựa vào tần suất truy cập, thời gian lấy lại dữ liệu và chi phí.
+AI-DLC giúp nhóm tổ chức công việc và lần theo quyết định khi AI tham gia nhiều giai đoạn phát triển.
 
-**ANT305** · AWS. Bài thực hành kết hợp Iceberg truy vấn bằng Athena, đồ thị Neptune và XGBoost, rồi dùng GraphRAG và agent để xem xét dấu hiệu gian lận.
+**DVT209** · Techcom Securities (TCBS), AWS
 
-**DVT305** · AWS. AWS giới thiệu Security Agent để đưa duyệt thiết kế và kiểm tra bảo mật lên sớm hơn, ở quy mô nhiều ứng dụng.
+TCBS báo cáo thời gian phát triển giảm 26% sau khi áp dụng Kiro và AI-DLC, đồng thời chia sẻ các bước từ thử nghiệm đến áp dụng toàn công ty.
 
-**MAM201** · AWS. Hanoi Local Zone và Outposts Gen2 minh họa hai cách xử lý nhu cầu tính toán tại địa phương hoặc đặt hạ tầng tại cơ sở.
+**ANT211** · AWS
 
-**IND203** · Techcom Life, AWS. Techcom Life chia sẻ cách thiết kế nền tảng bảo hiểm trên cloud và đưa AI vào kiến trúc ngay từ đầu.
+Lakehouse tham chiếu dựa trên S3 và Apache Iceberg, quản trị chung qua SageMaker và nối với Bedrock, AgentCore.
 
-**DEV208** · NTQ Solution. Quá trình chuyển NestJS từ EC2 và PM2 sang EKS và FluxCD đặt ra các vấn đề về trạng thái Git, phát hành và khôi phục.
+**DEV204** · FCAJ
 
-**AIM301** · AWS. Ví dụ đa agent giải thích vai trò chuyên biệt, truy xuất và đồng thuận qua Bedrock, DynamoDB, Lambda, Strands Agents và MCP.
+Cách chọn S3 Standard, Intelligent-Tiering hay lớp lưu trữ dài hạn dựa vào tần suất truy cập, thời gian lấy lại dữ liệu và chi phí.
 
-**PRT203-S** · Datadog. Giám sát GenAI cần đo chi phí, an toàn và chất lượng câu trả lời cùng tín hiệu hạ tầng để điều tra kết quả sai hoặc lộ thông tin.
+**ANT305** · AWS
 
-**PRT202-S** · SoftwareOne Việt Nam. Kho tri thức được quản trị gom các nguồn rời rạc để quy trình có thể tra cứu bằng ngôn ngữ tự nhiên và thao tác trong phạm vi quyền.
+Bài thực hành kết hợp Iceberg truy vấn bằng Athena, đồ thị Neptune và XGBoost, rồi dùng GraphRAG và agent để xem xét dấu hiệu gian lận.
 
-**PRT204-S** · Renova Cloud. Platform engineering chuẩn hóa và tự động hóa vận hành để hệ thống giữ ổn định khi tần suất phát hành có AI hỗ trợ tăng.
+**DVT305** · AWS
 
-**DEV203** · VinUni. Strands Agents, LangGraph và AgentCore minh họa các lựa chọn điều phối, chạy công cụ, lưu ngữ cảnh và giám sát.
+AWS giới thiệu Security Agent để đưa duyệt thiết kế và kiểm tra bảo mật lên sớm hơn, ở quy mô nhiều ứng dụng.
+
+**MAM201** · AWS
+
+Hanoi Local Zone và Outposts Gen2 minh họa hai cách xử lý nhu cầu tính toán tại địa phương hoặc đặt hạ tầng tại cơ sở.
+
+**IND203** · Techcom Life, AWS
+
+Techcom Life chia sẻ cách thiết kế nền tảng bảo hiểm trên cloud và đưa AI vào kiến trúc ngay từ đầu.
+
+**DEV208** · NTQ Solution
+
+Quá trình chuyển NestJS từ EC2 và PM2 sang EKS và FluxCD đặt ra các vấn đề về trạng thái Git, phát hành và khôi phục.
+
+**AIM301** · AWS
+
+Ví dụ đa agent giải thích vai trò chuyên biệt, truy xuất và đồng thuận qua Bedrock, DynamoDB, Lambda, Strands Agents và MCP.
+
+**PRT203-S** · Datadog
+
+Giám sát GenAI cần đo chi phí, an toàn và chất lượng câu trả lời cùng tín hiệu hạ tầng để điều tra kết quả sai hoặc lộ thông tin.
+
+**PRT202-S** · SoftwareOne Việt Nam
+
+Kho tri thức được quản trị gom các nguồn rời rạc để quy trình có thể tra cứu bằng ngôn ngữ tự nhiên và thao tác trong phạm vi quyền.
+
+**PRT204-S** · Renova Cloud
+
+Platform engineering chuẩn hóa và tự động hóa vận hành để hệ thống giữ ổn định khi tần suất phát hành có AI hỗ trợ tăng.
+
+**DEV203** · VinUni
+
+Strands Agents, LangGraph và AgentCore minh họa các lựa chọn điều phối, chạy công cụ, lưu ngữ cảnh và giám sát.
 
 ### Cuối buổi chiều
 
-**DEV206** · FCAJ. Agent có thể đề xuất và kiểm tra thay đổi Terraform hoặc OpenTofu qua GitOps. Con người duyệt cập nhật hạ tầng và biện pháp khắc phục.
+**DEV206** · FCAJ
 
-**ANT205** · AWS. Amazon Quick Suite nối dữ liệu có và không có cấu trúc để truy vấn bằng ngôn ngữ tự nhiên và dùng kết quả trong quy trình nghiệp vụ.
+Agent có thể đề xuất và kiểm tra thay đổi Terraform hoặc OpenTofu qua GitOps. Con người duyệt cập nhật hạ tầng và biện pháp khắc phục.
 
-**ANT214** · VPBank. VPBank cho biết đã hợp nhất hơn 600 TB. Phần chia sẻ giải thích cách Redshift kết hợp lakehouse để chia sẻ dữ liệu không cần sao chép và tinh chỉnh hiệu suất.
+**ANT205** · AWS
 
-**MAM203** · AWS. Lộ trình rà soát ứng dụng cũ, đóng gói bằng container và dùng EKS Hybrid Nodes để chuyển dần giữa hạ tầng nội bộ và cloud.
+Amazon Quick Suite nối dữ liệu có và không có cấu trúc để truy vấn bằng ngôn ngữ tự nhiên và dùng kết quả trong quy trình nghiệp vụ.
 
-**IND304** · AWS. AI-DLC hỗ trợ ghi lại thay đổi yêu cầu, lựa chọn thiết kế và cách kiểm chứng dưới sự giám sát của kỹ sư.
+**ANT214** · VPBank
 
-**DEV207** · System Administrator. Ví dụ DevOps Agent đặt phạm vi quyền đọc hạ tầng và xem xét tuân thủ cùng chi phí trước khi triển khai.
+VPBank cho biết đã hợp nhất hơn 600 TB. Phần chia sẻ giải thích cách Redshift kết hợp lakehouse để chia sẻ dữ liệu không cần sao chép và tinh chỉnh hiệu suất.
 
-**AIM401** · AWS. MCP cung cấp hướng dẫn dịch vụ cho agent viết mã, còn máy chủ tri thức mô tả liên hệ giữa dịch vụ và phụ thuộc trong dự án.
+**MAM203** · AWS
 
-**MAM302** · AWS. Trường hợp Vinamilk kết hợp GitOps có AI hỗ trợ, EKS và Argo CD để cấp phát nhất quán và khôi phục liên Region, có bước duyệt của người vận hành.
+Lộ trình rà soát ứng dụng cũ, đóng gói bằng container và dùng EKS Hybrid Nodes để chuyển dần giữa hạ tầng nội bộ và cloud.
 
-**AIM202** · VIB, AWS. Ví dụ doanh nghiệp dùng Amazon Quick để tìm thông tin qua nhiều hệ thống và đưa kết quả vào công việc thường ngày.
+**IND304** · AWS
 
-**DEV210** · Vietnam International Bank. VIB trình bày ngưỡng chi phí và cơ chế tạm dừng để ứng phó với prompt quá lớn, agent lặp nhiều lần hoặc lưu lượng tăng đột ngột.
+AI-DLC hỗ trợ ghi lại thay đổi yêu cầu, lựa chọn thiết kế và cách kiểm chứng dưới sự giám sát của kỹ sư.
 
-**MAM303** · AWS. Nền dữ liệu nhà máy kết nối SCADA, hệ thống lưu lịch sử và MES để phục vụ phân tích và ứng dụng AI.
+**DEV207** · System Administrator
 
-**AIM203** · AWS. Kiến trúc bảo mật kết hợp danh tính workload, giám sát, bảo vệ dữ liệu, guardrails và đánh giá hành vi.
+Ví dụ DevOps Agent đặt phạm vi quyền đọc hạ tầng và xem xét tuân thủ cùng chi phí trước khi triển khai.
 
-**DVT303** · GoTymeX. Demo sự cố ghép trace ứng dụng, chỉ số Datadog và tín hiệu hạ tầng qua nhiều dịch vụ, tài khoản để khoanh vùng nguyên nhân.
+**AIM401** · AWS
+
+MCP cung cấp hướng dẫn dịch vụ cho agent viết mã, còn máy chủ tri thức mô tả liên hệ giữa dịch vụ và phụ thuộc trong dự án.
+
+**MAM302** · AWS
+
+Trường hợp Vinamilk kết hợp GitOps có AI hỗ trợ, EKS và Argo CD để cấp phát nhất quán và khôi phục liên Region, có bước duyệt của người vận hành.
+
+**AIM202** · VIB, AWS
+
+Ví dụ doanh nghiệp dùng Amazon Quick để tìm thông tin qua nhiều hệ thống và đưa kết quả vào công việc thường ngày.
+
+**DEV210** · Vietnam International Bank
+
+VIB trình bày ngưỡng chi phí và cơ chế tạm dừng để ứng phó với prompt quá lớn, agent lặp nhiều lần hoặc lưu lượng tăng đột ngột.
+
+**MAM303** · AWS
+
+Nền dữ liệu nhà máy kết nối SCADA, hệ thống lưu lịch sử và MES để phục vụ phân tích và ứng dụng AI.
+
+**AIM203** · AWS
+
+Kiến trúc bảo mật kết hợp danh tính workload, giám sát, bảo vệ dữ liệu, guardrails và đánh giá hành vi.
+
+**DVT303** · GoTymeX
+
+Demo sự cố ghép trace ứng dụng, chỉ số Datadog và tín hiệu hạ tầng qua nhiều dịch vụ, tài khoản để khoanh vùng nguyên nhân.
 
 ## Liên hệ với LabelVoice
 

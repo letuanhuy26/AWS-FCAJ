@@ -15,13 +15,19 @@ Connect hybrid search to question answering, practice SAM deployment, prepare da
 
 Trace how relevant source passages reach the model, then design a chat flow that uses them to support answers.
 
-**References** · [RAG paper](https://arxiv.org/pdf/2005.11401) · [AWS RAG overview](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
+**References**
+
+- [RAG paper](https://arxiv.org/pdf/2005.11401)
+- [AWS RAG overview](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
 
 ### 01/12/2026
 
 Run the sample frontend and test requests in Postman. Use SAM to build the Lambda and API Gateway backend, test ride-time and photo-processing features, then clean up.
 
-**References** · [Lab 26 — Frontend and API Gateway](https://000135.awsfcaj.com/en/1-front-end-deployment/) · [Lab 27 — AWS SAM](https://000066.awsfcaj.com/vi/1-introduce/)
+**References**
+
+- [Lab 26 — Frontend and API Gateway](https://000135.awsfcaj.com/en/1-front-end-deployment/)
+- [Lab 27 — AWS SAM](https://000066.awsfcaj.com/vi/1-introduce/)
 
 ### 02/12/2026
 
@@ -31,19 +37,26 @@ At Immersion Day, prepare and export a dataset with SageMaker Data Wrangler. Wor
 
 Build test cases from the collected documents and compare answers with retrieved passages. Record cases where retrieval misses evidence or brings back unrelated context.
 
-**References** · [AWS RAG overview](https://aws.amazon.com/what-is/retrieval-augmented-generation/) · [RAG paper](https://arxiv.org/pdf/2005.11401)
+**References**
+
+- [AWS RAG overview](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
+- [RAG paper](https://arxiv.org/pdf/2005.11401)
 
 ### 04/12/2026
 
 Review AWS Toolkit installation and authentication in VS Code, then identify coding tasks supported by Amazon Q and the lab's CodeWhisperer material.
 
-**References** · [Lab 29 — AWS Toolkit](https://000087.awsfcaj.com/vi/1-introduce/)
+**References**
+
+- [Lab 29 — AWS Toolkit](https://000087.awsfcaj.com/vi/1-introduce/)
 
 ### 05/12/2026
 
 Review the test cases and distinguish retrieval quality, answer generation and SageMaker model evaluation.
 
-**References** · [AWS RAG overview](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
+**References**
+
+- [AWS RAG overview](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
 
 ## Expected outcomes
 

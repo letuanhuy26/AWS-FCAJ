@@ -15,7 +15,9 @@ Practice database connectivity and recovery, observe scaling under varying load,
 
 Provision RDS in Lab 05, check the connection from EC2, and use snapshots to practice backup and recovery. Review how replicas are managed.
 
-**References** · <https://000005.awsfcaj.com/>
+**References**
+
+- <https://000005.awsfcaj.com/>
 
 ### 06/10/2026
 
@@ -25,7 +27,9 @@ Use the progress meeting to identify intended users, define the application scop
 
 Standardize EC2 settings in a launch template, attach an Application Load Balancer to the Auto Scaling group in Lab 06, and observe instance counts as load rises and falls.
 
-**References** · <https://000006.awsfcaj.com/>
+**References**
+
+- <https://000006.awsfcaj.com/>
 
 ### 08/10/2026 – 09/10/2026
 
