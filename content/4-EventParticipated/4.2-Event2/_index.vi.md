@@ -22,11 +22,11 @@ Trong bản mẫu trợ lý IT, mô hình xác định ý định, kho tri thứ
 
 Bài tập nhỏ kết hợp thiết kế prompt, truy xuất tăng cường và kho tri thức trên AWS. Nếu người dùng hỏi thời lượng cả mùa nhưng trợ lý trả thời lượng buổi khởi động, hãy xem đoạn nguồn trước. Nguồn nói về kickoff cho thấy cần xem lại nhãn hay cách chọn tài liệu. Nếu bộ truy xuất đã chọn đúng thông báo cả mùa, nhóm có thể tập trung sửa chỉ dẫn cho mô hình.
 
-| Ca thử | Kết quả mong đợi |
-| --- | --- |
-| Hỏi cả mùa kéo dài bao lâu | Chọn thông báo cả mùa và dẫn đoạn nguồn làm căn cứ |
-| Hỏi chung sự kiện kéo dài bao lâu | Hỏi lại người dùng muốn nói đến buổi khởi động hay cả mùa |
-| Hỏi số thành viên tối đa khi tài liệu không đề cập | Nêu dữ liệu đang thiếu và chỉ người dùng đến ban tổ chức |
+**Hỏi cả mùa kéo dài bao lâu.** Chọn thông báo cả mùa và dẫn đoạn nguồn làm căn cứ.
+
+**Hỏi chung sự kiện kéo dài bao lâu.** Hỏi lại người dùng muốn nói đến buổi khởi động hay cả mùa.
+
+**Hỏi số thành viên tối đa khi tài liệu không đề cập.** Nêu dữ liệu đang thiếu và chỉ người dùng đến ban tổ chức.
 
 Giữ nguyên bộ câu hỏi giữa các lần thử giúp nhìn rõ tác động của từng thay đổi. Khi trao đổi với nhóm hoặc người hướng dẫn, có thể gửi kèm câu hỏi, đoạn truy xuất và câu trả lời để cùng đối chiếu.
 

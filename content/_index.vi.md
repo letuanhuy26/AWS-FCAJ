@@ -6,16 +6,9 @@ chapter: false
 
 ## Hồ sơ thực tập sinh
 
-| Thông tin | Chi tiết |
-| --- | --- |
-| Họ tên | Le Tuan Huy |
-| Mã số sinh viên | SE203989 |
-| Điện thoại | 0938341932 |
-| Email | letuanhuy0903@gmail.com |
-| Trường | Đại học FPT TP. Hồ Chí Minh |
-| Đơn vị tiếp nhận | Công ty TNHH Amazon Web Services Vietnam |
-| Vai trò | FCJ Cloud Intern |
-| Kỳ thực tập | 21/09/2026 – 14/12/2026 |
+Em là **Le Tuan Huy**, MSSV **SE203989**, sinh viên Đại học FPT TP. Hồ Chí Minh. Em thực tập với vai trò **FCJ Cloud Intern** tại Công ty TNHH Amazon Web Services Vietnam từ ngày 21/09/2026 đến ngày 14/12/2026.
+
+Có thể liên hệ với em qua số **0938341932** hoặc email **letuanhuy0903@gmail.com**.
 
 <img src="/images/avatar.jpeg" alt="Ảnh chân dung Le Tuan Huy" width="300">
 

@@ -11,12 +11,21 @@ Settle frontend requirements and the visual identity, then review architecture c
 
 ## Activity log
 
-| Day | Activity | From | To | Reading and labs |
-| --- | --- | --- | --- | --- |
-| 2 | Validate the workshop flow against its requirements and align the diagram and settings with the implementation. Estimate cost, compare leaner resource options and record agreed changes in the guide. | 16/11/2026 | 18/11/2026 |  |
-| 5 | Compare identity options and draft the workshop requirements. | 19/11/2026 | 19/11/2026 |  |
-| 6 | Recheck the data tool with the project team, settle the visual identity and workshop deliverables, and report progress. | 20/11/2026 | 20/11/2026 |  |
-| 7 | Continue collecting data and revise the diagram using the cost-saving options under review. | 21/11/2026 | 21/11/2026 |  |
+### 16/11/2026 – 18/11/2026
+
+Validate the workshop flow against its requirements and align the diagram and settings with the implementation. Estimate cost, compare leaner resource options and record agreed changes in the guide.
+
+### 19/11/2026
+
+Compare identity options and draft the workshop requirements.
+
+### 20/11/2026
+
+Recheck the data tool with the project team, settle the visual identity and workshop deliverables, and report progress.
+
+### 21/11/2026
+
+Continue collecting data and revise the diagram using the cost-saving options under review.
 
 ## Weekly outcomes
 

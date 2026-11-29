@@ -17,11 +17,11 @@ Nguyen Gia Hung is listed for the AWS opening on agentic workflows, followed by 
 
 The AWS segment traces the move from chat interfaces to tool-using agents and then to systems with several coordinated roles. The outline names CrewAI, Google ADK, LangGraph, LangChain, LlamaIndex, OpenAI Agents SDK and Strands Agents as framework options.
 
-| AgentCore area | Role in the workflow |
-| --- | --- |
-| Memory and tools | Carry context across turns and retain longer-term information, with self-managed storage as an option. Gateway connects approved APIs and Lambda functions through MCP and IAM. The browser and interpreter support authorized web and analysis tasks. |
-| Runtime and identity | Run agents in isolated sessions, including longer jobs. Assign workload identities and scope calls to approved tools and APIs for auditing and access control. |
-| Observability | Trace agent decisions and tool calls. Use logs, token counts and latency measurements to follow behavior and cost. |
+**Memory and tools.** Carry context across turns and retain longer-term information, with self-managed storage as an option. Gateway connects approved APIs and Lambda functions through MCP and IAM. The browser and interpreter support authorized web and analysis tasks.
+
+**Runtime and identity.** Run agents in isolated sessions, including longer jobs. Assign workload identities and scope calls to approved tools and APIs for auditing and access control.
+
+**Observability.** Trace agent decisions and tool calls. Use logs, token counts and latency measurements to follow behavior and cost.
 
 Managed components handle infrastructure to support scaling and governance. The outline also lists solutions from AWS Marketplace and a proof-of-concept demo. [AgentCore demo](http://agentcore.builderstudio.marketing.aws.dev)
 

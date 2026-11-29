@@ -11,12 +11,25 @@ Study how Kubernetes organizes containers and practice delivering a GitHub chang
 
 ## Activity log
 
-| Day | Activity | From | To | Reading and labs |
-| --- | --- | --- | --- | --- |
-| 2 | Update the architecture and review Lab 126 by layer, covering clusters, worker nodes, pods, Deployments and DaemonSets. Trace how microservices are deployed to EKS. | 02/11/2026 | 03/11/2026 | <https://000126.awsfcaj.com/> |
-| 4 | Agree on data sources and formats, run feature checks and address defects, then map the user journey with the team. | 04/11/2026 | 04/11/2026 |  |
-| 5 | Create the EKS cluster in Lab 62, then use GitHub, CodePipeline and CodeBuild to build and publish images and deploy on commits. Configure cluster RBAC for the deployment steps. | 05/11/2026 | 05/11/2026 | <https://000062.awsfcaj.com/> |
-| 6 | Report the status of current work at the weekly meeting. | 06/11/2026 | 06/11/2026 |  |
+### 02/11/2026 – 03/11/2026
+
+Update the architecture and review Lab 126 by layer, covering clusters, worker nodes, pods, Deployments and DaemonSets. Trace how microservices are deployed to EKS.
+
+**References** · <https://000126.awsfcaj.com/>
+
+### 04/11/2026
+
+Agree on data sources and formats, run feature checks and address defects, then map the user journey with the team.
+
+### 05/11/2026
+
+Create the EKS cluster in Lab 62, then use GitHub, CodePipeline and CodeBuild to build and publish images and deploy on commits. Configure cluster RBAC for the deployment steps.
+
+**References** · <https://000062.awsfcaj.com/>
+
+### 06/11/2026
+
+Report the status of current work at the weekly meeting.
 
 ## Weekly outcomes
 

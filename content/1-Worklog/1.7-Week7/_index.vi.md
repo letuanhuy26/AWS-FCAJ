@@ -11,12 +11,25 @@ Tìm hiểu cách Kubernetes tổ chức container và thực hành đưa bản 
 
 ## Các đầu việc
 
-| Thứ | Nội dung | Từ ngày | Đến ngày | Tài liệu |
-| --- | --- | --- | --- | --- |
-| 2 | Cập nhật sơ đồ kiến trúc và đọc Lab 126 theo từng lớp: cluster, worker node, Pod, Deployment và DaemonSet. Xem trình tự triển khai microservice trên EKS. | 02/11/2026 | 03/11/2026 | <https://000126.awsfcaj.com/> |
-| 4 | Chốt nguồn và định dạng dữ liệu, kiểm tra tính năng và sửa các lỗi phát hiện. Sau đó mô tả luồng người dùng cùng nhóm. | 04/11/2026 | 04/11/2026 |  |
-| 5 | Trong Lab 62, tạo cluster EKS và thiết lập pipeline GitHub, CodePipeline, CodeBuild để build, đẩy image và triển khai theo commit. Cấu hình RBAC cho các bước cần truy cập cluster. | 05/11/2026 | 05/11/2026 | <https://000062.awsfcaj.com/> |
-| 6 | Báo cáo trạng thái các phần đang làm trong buổi họp tuần. | 06/11/2026 | 06/11/2026 |  |
+### 02/11/2026 – 03/11/2026
+
+Cập nhật sơ đồ kiến trúc và đọc Lab 126 theo từng lớp: cluster, worker node, Pod, Deployment và DaemonSet. Xem trình tự triển khai microservice trên EKS.
+
+**Tài liệu tham khảo** · <https://000126.awsfcaj.com/>
+
+### 04/11/2026
+
+Chốt nguồn và định dạng dữ liệu, kiểm tra tính năng và sửa các lỗi phát hiện. Sau đó mô tả luồng người dùng cùng nhóm.
+
+### 05/11/2026
+
+Trong Lab 62, tạo cluster EKS và thiết lập pipeline GitHub, CodePipeline, CodeBuild để build, đẩy image và triển khai theo commit. Cấu hình RBAC cho các bước cần truy cập cluster.
+
+**Tài liệu tham khảo** · <https://000062.awsfcaj.com/>
+
+### 06/11/2026
+
+Báo cáo trạng thái các phần đang làm trong buổi họp tuần.
 
 ## Kết quả trong tuần
 

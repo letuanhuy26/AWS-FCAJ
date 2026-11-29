@@ -24,11 +24,11 @@ The mini challenge combined prompt design and retrieval-augmented generation on 
 
 Use the same questions after each revision:
 
-| Test case | Expected behavior |
-| --- | --- |
-| A question about the length of the season | Find the season announcement and support the answer with that source |
-| A question asking how long the event lasts | Ask whether the user means the kickoff or the season |
-| A question about the maximum team size when the announcement omits it | Say the source lacks that detail and direct the user to the organizers |
+**A question about the length of the season.** Find the season announcement and support the answer with that source.
+
+**A question asking how long the event lasts.** Ask whether the user means the kickoff or the season.
+
+**A question about the maximum team size when the announcement omits it.** Say the source lacks that detail and direct the user to the organizers.
 
 Keeping the original question, excerpt and answer together also gives teammates and mentors something specific to review.
 

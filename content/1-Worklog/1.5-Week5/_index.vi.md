@@ -11,12 +11,25 @@ Chuyển ý tưởng dự án thành sơ đồ kiến trúc, thử đưa máy �
 
 ## Các đầu việc
 
-| Thứ | Nội dung | Từ ngày | Đến ngày | Tài liệu |
-| --- | --- | --- | --- | --- |
-| 2 | Bổ sung thông tin còn thiếu cho bản đề xuất và vẽ các khối kiến trúc chính. | 19/10/2026 | 19/10/2026 |  |
-| 3 | Cùng nhóm xác định vấn đề ứng dụng cần giải quyết, viết phần đề xuất và mô tả các luồng thao tác chính. | 20/10/2026 | 20/10/2026 |  |
-| 4 | Học mô-đun 1–6 và chốt danh sách chức năng dự kiến. Trong Lab 14, xuất máy ảo khỏi nền tảng nội bộ, tải tệp lên S3 và nhập lại dưới dạng AMI. | 21/10/2026 | 22/10/2026 | <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7><br><https://000014.awsfcaj.com/> |
-| 6 | Gắn tag vào EC2 và dùng IAM role, Lambda cùng EventBridge để thực hành tự động hóa chi phí trong Lab 22. Mang kết quả vào buổi cập nhật nhóm. | 23/10/2026 | 23/10/2026 | <https://000022.awsfcaj.com/> |
+### 19/10/2026
+
+Bổ sung thông tin còn thiếu cho bản đề xuất và vẽ các khối kiến trúc chính.
+
+### 20/10/2026
+
+Cùng nhóm xác định vấn đề ứng dụng cần giải quyết, viết phần đề xuất và mô tả các luồng thao tác chính.
+
+### 21/10/2026 – 22/10/2026
+
+Học mô-đun 1–6 và chốt danh sách chức năng dự kiến. Trong Lab 14, xuất máy ảo khỏi nền tảng nội bộ, tải tệp lên S3 và nhập lại dưới dạng AMI.
+
+**Tài liệu tham khảo** · <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7> · <https://000014.awsfcaj.com/>
+
+### 23/10/2026
+
+Gắn tag vào EC2 và dùng IAM role, Lambda cùng EventBridge để thực hành tự động hóa chi phí trong Lab 22. Mang kết quả vào buổi cập nhật nhóm.
+
+**Tài liệu tham khảo** · <https://000022.awsfcaj.com/>
 
 ## Kết quả trong tuần
 
